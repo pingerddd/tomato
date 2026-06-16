@@ -1,0 +1,10 @@
+# Large files
+*.pdf
+
+# Temp files
+extract_pdf.py
+pdf_text.txt
+
+# OS files
+.DS_Store
+Thumbs.db
